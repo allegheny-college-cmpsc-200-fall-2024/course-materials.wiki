@@ -330,7 +330,6 @@ which arm-none-eabi-gcc
 
 ###### Mac `M1`/`M2` note
 
-We've been able to do something some folks claim impossible. Instead of using `lldb`, we need to build another library from source. 
 If you have an `M1` or `M2` mac, see the following `gist`:
 
 * [Apple M1 ARM GDB Build from Source with Python Support](https://gist.github.com/dluman/d121472beef219f456417ee0b7647840)
@@ -342,7 +341,7 @@ To use this script:
 * run the file from your terminal by typing `sh build.sh`
 * follow the instructions in the comments at the top of the `build.sh` script file
 
-Anywhere that you need to supply a value for `gdb`, use the path to the `gdb` folder inside the 
+Anywhere that you need to supply a value for `gdb`, use the path to the `gdb` folder just created.
 
 For most users, the above script will work. However, there are some cases where we need to add an extra flag to the list of flags in the script. 
 For users encountering a failing build due to a "prototype" error, add the `-Wno-strict-prototypes` flag to the list included in the comment at 
