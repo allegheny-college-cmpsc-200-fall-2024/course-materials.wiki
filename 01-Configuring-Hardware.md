@@ -6,12 +6,3 @@ The diagram below demonstrates the correct way to wire the probe and target devi
 displaying the relationships and connections between contact points and "pins" on a device. 
 
 ![image](https://www.raspberrypi.com/documentation/microcontrollers/images/wiring.png)
-
-### "Pinout" listing
-
-|Pin name |Destination |
-:---------|:-----------|
-|Pico A Ground |Pico B Ground |
-|Pico A GPIO4/UART1 TX |Pico B GPIO1/UART0 RX |
-|Pico A GPIO5/UART1 RX |Pico B GPIO1/UART0 TX |
-
