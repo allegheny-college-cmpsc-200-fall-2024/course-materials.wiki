@@ -365,15 +365,4 @@ The above two settings are _folder paths only_ and do not reference specific exe
 * `mingw64.root`:`FOLDER_PATH_TO_MINGW64`
 * `msys.root`:`FOLDER_PATH_TO_MSYS2_INSTALL`
 
-#### Flashing Pico memory with `picoprobe`
-
-The makers of the Raspberry Pi host a pre-built `uf2` binary of the `picoprobe` for us to use with our Raspberry Pi Pico W devices. To install it on the target device:
-
-* [download the pre-built binary](https://github.com/raspberrypi/picoprobe/releases/latest/download/picoprobe.uf2)
-* press the `BOOTSEL` button on the Pico W
-* connect the Pico W to your PC via USB A to MicroUSB cable
-  * the device should mount as an external drive
-* open a window to explore the device and drag the `picoprobe.uf2` file to it
-* once installed, the device will reboot and disappear from the devices listed on your PC
-
 
