@@ -37,7 +37,7 @@ git reset --hard 6a7db34
 
 ```bash
 echo 'export PICO_SDK_PATH="PATH_TO_YOUR_PICO_SDK"' >> YOUR_PROFILE_FILE
-source YOUR_PROFILE_FILE"
+source YOUR_PROFILE_FILE
 ```
 |Operating system |Likely profile file |
 |:----------------|:-------------------|
