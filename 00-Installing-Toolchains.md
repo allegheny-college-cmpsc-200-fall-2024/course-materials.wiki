@@ -26,9 +26,11 @@ Use this folder for the remainder of our setup unless otherwise dictated.
 
 We first need the Pico SDK (software development kit), package which gives us Pico platform-specific macros, functionality, and commands.
 
-* `clone` the SDK repository using the following command:
+* `clone` the SDK repository using the following commands
 ```bash
 git clone -b master --recurse-submodules https://github.com/raspberrypi/pico-sdk.git
+cd pico-sdk
+git reset --hard 6a7db34
 ```
 
 * run the following command in your terminal, replacing the relevant parts with your paths:
