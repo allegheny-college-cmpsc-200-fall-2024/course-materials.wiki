@@ -12,9 +12,6 @@ displaying the relationships and connections between contact points and "pins" o
 |Pin name |Destination |
 :---------|:-----------|
 |Pico A Ground |Pico B Ground |
-|Pico A GPIO2    |Pico B SWCLK |
-|Pico A GPIO3    |Pico B SWDIO |
 |Pico A GPIO4/UART1 TX |Pico B GPIO1/UART0 RX |
 |Pico A GPIO5/UART1 RX |Pico B GPIO1/UART0 TX |
-|Pico A VSYS |Pico B VSYS |
 
