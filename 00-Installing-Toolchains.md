@@ -39,6 +39,7 @@ git reset --hard 6a7db34
 echo 'export PICO_SDK_PATH="PATH_TO_YOUR_PICO_SDK"' >> YOUR_PROFILE_FILE
 source YOUR_PROFILE_FILE
 ```
+
 |Operating system |Likely profile file |
 |:----------------|:-------------------|
 |MacOS            |`~/.zshrc`          |
@@ -62,6 +63,11 @@ source YOUR_PROFILE_FILE
 > All of the installation commands listed below assume that your terminal session is `cd`'d to your `VSARM` folder.
 
 Some tools that we need may already be installed by `brew`. If they are, your installation will update rather than reinstall.
+
+If you do not have `Homebrew`, you should install it:
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
 
 ##### `ARM` cross-compiler
 
