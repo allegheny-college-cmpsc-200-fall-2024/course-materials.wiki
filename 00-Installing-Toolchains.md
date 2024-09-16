@@ -24,6 +24,8 @@ Use this folder for the remainder of our setup unless otherwise dictated.
 
 #### Pico SDK
 
+Using the `VSARM` folder, do the following:
+
 We first need the Pico SDK (software development kit), package which gives us Pico platform-specific macros, functionality, and commands. Our work requires `1.5.1`, so you'll need to add an additional step after you've `clone`d the repository: resetting the repo's contents to a specific commit.
 
 * `clone` the SDK repository using the following commands
