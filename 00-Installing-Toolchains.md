@@ -48,7 +48,7 @@ source YOUR_PROFILE_FILE
 |Unix             |`~/.bashrc`, `~/.bash_profile`, or `~/.profile` |
 
 * reload the your profile file by _sourcing_ it: `source ~/.YOUR_PROFILE_FILE`
-* to test if the value is set correctly, type `echo $PICO_SDK`
+* to test if the value is set correctly, type `echo $PICO_SDK_PATH`
   * if set correctly, you should see the correct path to your SDK installation
 
 <sup>†</sup> Windows users: after installing some OS-specific tools highlighted below (`MSYS2`), you'll have this file if you do not already.
