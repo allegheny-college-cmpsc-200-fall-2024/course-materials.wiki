@@ -10,7 +10,9 @@ the setup allowing for this process is more-or-less complicated depending on a f
 The instructions below work on the vast majority of systems, though we'll need to tweak some approaches
 for some.
 
-### Isolating your installations
+### Common configuration
+
+#### Isolating your installations
 
 To isolate the impact of downloading tools which may replace others central to the function of your operating system, 
 we need to install tools in a separate location. This ensures that you have a unique installation of the pieces of the 
@@ -19,8 +21,6 @@ we need to install tools in a separate location. This ensures that you have a un
 * in a memorable, accessible location, make a folder called `VSARM`
 
 Use this folder for the remainder of our setup unless otherwise dictated.
-
-### Common configuration
 
 #### Pico SDK
 
